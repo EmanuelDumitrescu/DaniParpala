@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial - Daniel Parpala</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .sector-hero {
+            max-width: 900px;
+            margin: 0 auto 2.5rem;
+            text-align: center;
+        }
+
+        .sector-hero h1 {
+            margin-bottom: 1rem;
+            color: #333;
+            font-size: clamp(2.2rem, 5vw, 4.5rem);
+            line-height: 1;
+            letter-spacing: -0.04em;
+        }
+
+        .sector-description {
+            max-width: 780px;
+            margin: 0 auto;
+            color: #666;
+        }
+
+        .sector-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin: 2.5rem 0;
+            padding: 1.5rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .sector-stats div { text-align: center; }
+        .sector-stats strong { display: block; font-size: 1.5rem; color: #333; }
+        .sector-stats span { color: #666; font-size: 0.875rem; }
+
+        .sector-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.5rem;
+        }
+
+        .project-card {
+            position: relative;
+            min-height: 420px;
+            overflow: hidden;
+            background: #333;
+            text-decoration: none;
+            color: white;
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .project-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.05) 65%);
+        }
+
+        .project-card:hover img { transform: scale(1.04); }
+
+        .project-card div {
+            position: absolute;
+            z-index: 2;
+            left: 1.5rem;
+            right: 1.5rem;
+            bottom: 1.5rem;
+        }
+
+        .project-card h3 { margin: 0 0 0.5rem; color: white; font-size: 1.75rem; }
+        .project-card p { display: inline-block; margin: 0; color: white; border-bottom: 2px solid white; padding-bottom: 4px; }
+
+        @media (max-width: 768px) {
+            .sector-stats { grid-template-columns: 1fr; }
+            .sector-gallery { grid-template-columns: 1fr; }
+            .project-card { min-height: 360px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Daniel Parpala</h1>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="nav-dropdown">
+                    <a href="gallery.html">Sectors</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="commercial.html">Commercial</a></li>
+                        <li><a href="residential.html">Residential</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <div class="sector-hero">
+                <h1>Commercial Painting Solutions</h1>
+                <p class="sector-description">
+                    Our commercial painting expertise covers offices, public spaces and commercial properties,
+                    delivering carefully planned finishes for live and occupied environments.
+                </p>
+
+                <div class="sector-stats" aria-label="Commercial project statistics">
+                    <div><strong>Experienced</strong><span>Professional project delivery</span></div>
+                    <div><strong>Commercial Clients</strong><span>Businesses and public organisations</span></div>
+                    <div><strong>Multiple</strong><span>Commercial projects completed</span></div>
+                </div>
+
+                <div class="sector-gallery">
+                    <a href="london-bridge.html" class="project-card">
+                        <img src="images/London Bridge/1.jpg" alt="London Bridge">
+                        <div><h3>London Bridge</h3><p>Learn More →</p></div>
+                    </a>
+
+                    <a href="londons-eye.html" class="project-card">
+                        <img src="images/London's Eye/1.jpg" alt="London's Eye">
+                        <div><h3>London's Eye</h3><p>Learn More →</p></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-cta">
+            <h2>Ready to transform your Space?</h2>
+            <p>Let’s discuss your next painting project and bring your vision to life.</p>
+            <a href="contact.html" class="footer-cta-link">Get in touch</a>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Daniel Parpala. All rights reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

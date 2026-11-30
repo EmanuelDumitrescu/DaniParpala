@@ -136,11 +136,96 @@ footer {
     background-color: #333;
     color: white;
     text-align: center;
-    padding: 2rem 0;
+    padding: 2.5rem 20px;
     margin-top: 2rem;
 }
 
-/* Responsive Design */
+.footer-cta h2 {
+    margin-bottom: 1rem;
+    color: white;
+    font-size: 2rem;
+}
+
+.footer-cta p {
+    color: #ddd;
+    margin-bottom: 1.25rem;
+}
+
+.footer-cta-link {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.footer-cta-link:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.footer-copyright {
+    margin-top: 1.5rem;
+    color: #bbb;
+    font-size: 0.9rem;
+}
+
+/* Sectors dropdown */
+.nav-dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    margin: 0;
+    padding: 0.5rem 0;
+    list-style: none;
+    background-color: #333;
+    border-radius: 5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: 0.2s ease;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu li {
+    margin: 0;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px 16px;
+    white-space: nowrap;
+}
+
+.sector-section {
+    scroll-margin-top: 100px;
+    margin-bottom: 4rem;
+}
+
+.sector-section h2 {
+    margin-bottom: 0.5rem;
+}
+
+.sector-description {
+    max-width: 760px;
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
 @media (max-width: 768px) {
     .nav-links {
         gap: 1rem;
@@ -152,5 +237,28 @@ footer {
 
     .section h2 {
         font-size: 1.8rem;
+    }
+
+    .nav-dropdown {
+        width: 100%;
+    }
+
+    .dropdown-menu {
+        position: static;
+        display: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        background: transparent;
+    }
+
+    .nav-dropdown:hover .dropdown-menu,
+    .nav-dropdown:focus-within .dropdown-menu {
+        display: block;
+    }
+
+    .dropdown-menu a {
+        padding: 8px 12px;
     }
 }

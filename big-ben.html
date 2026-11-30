@@ -114,7 +114,13 @@
             <ul class="nav-links">
                 <li><a href="index.html#home">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="gallery.html">My Work</a></li>
+                <li class="nav-dropdown">
+                    <a href="gallery.html">Sectors</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="commercial.html">Commercial</a></li>
+                        <li><a href="residential.html">Residential</a></li>
+                    </ul>
+                </li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
@@ -123,7 +129,6 @@
     <!-- Project Section -->
     <section class="section">
         <div class="container">
-            <a href="gallery.html" class="back-button">← Back to Gallery</a>
             
             <h2>Big Ben Project</h2>
             <p style="text-align: center; color: #666; margin-bottom: 2rem;">A beautiful collection of paintings from the iconic Big Ben</p>
@@ -155,7 +160,12 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Daniel Parpala. All rights reserved.</p>
+        <div class="footer-cta">
+            <h2>Ready to transform your Space?</h2>
+            <p>Let’s discuss your next painting project and bring your vision to life.</p>
+            <a href="contact.html" class="footer-cta-link">Get in touch</a>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Daniel Parpala. All rights reserved.</p>
     </footer>
 
     <script src="js/script.js"></script>
