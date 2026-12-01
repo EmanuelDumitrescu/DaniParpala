@@ -227,8 +227,26 @@ footer {
 }
 
 @media (max-width: 768px) {
+    .navbar .container {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .logo {
+        font-size: 1.1rem;
+    }
+
     .nav-links {
-        gap: 1rem;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.6rem 1rem;
+        font-size: 0.95rem;
+    }
+
+    .nav-links > li > a {
+        display: block;
+        padding: 0.25rem 0;
     }
 
     .hero h2 {

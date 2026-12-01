@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to Painter House</title>
+    <title>Professional Painting & Decorative Finishes</title>
     <link rel="stylesheet" href="css/styles.css">
     <style>
         .video-modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.8); }
@@ -65,8 +65,28 @@
         .testimonial-card p { margin-bottom: 1rem; }
 
         @media (max-width: 768px) {
-            .home-hero { min-height: 520px; }
-            .home-hero h1 { font-size: 3rem; }
+            .home-hero {
+                min-height: 520px;
+                background-size: cover;
+                background-position: center center;
+            }
+            .home-hero-content { max-width: 100%; }
+            .home-hero h1 { font-size: clamp(2.25rem, 12vw, 3rem); }
+            .home-hero p { font-size: 1rem; }
+            .hero-actions {
+                width: 100%;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.75rem;
+            }
+            .hero-actions .btn {
+                width: 100%;
+                min-height: 48px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+            }
             .trust-section, .home-sectors, .featured-grid, .testimonial-grid { grid-template-columns: 1fr; }
             .trust-section { gap: 2rem; }
             .trust-image { min-height: 300px; }
@@ -74,13 +94,23 @@
             .featured-card { min-height: 340px; }
             .home-stats { grid-template-columns: repeat(2, 1fr); }
         }
+
+        @media (max-width: 480px) {
+            .home-hero {
+                min-height: 580px;
+                background-position: center center;
+            }
+            .home-hero h1 {
+                font-size: clamp(2rem, 11vw, 2.6rem);
+            }
+            .home-hero p { margin-bottom: 1.5rem; }
+        }
     </style>
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
-            <h1 class="logo">Daniel Parpala</h1>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="about.html">About</a></li>
@@ -117,7 +147,7 @@
             <div>
                 <h2>Building Trust, Delivering Quality</h2>
                 <p>I deliver painting projects with a focus on quality, preparation, reliability and careful attention to detail. From the initial consultation to the final finish, every project is approached with thoughtful planning and a professional finish.</p>
-                <a href="about.html" class="trust-link">Why Choose Daniel →</a>
+                <a href="about.html" class="trust-link">Why Choose Us →</a>
             </div>
             <div class="trust-image" role="img" aria-label="Big Ben painting project"></div>
         </div>
@@ -211,10 +241,6 @@
             <h2>Client Testimonials</h2>
             <div class="testimonial-grid">
                 <div class="testimonial-card">
-                    <p>“Daniel delivered excellent attention to detail and maintained a highly professional approach throughout the project.”</p>
-                    <strong>Residential Client</strong>
-                </div>
-                <div class="testimonial-card">
                     <p>“The finished result was carefully completed, organised and delivered with clear communication at every stage.”</p>
                     <strong>Commercial Client</strong>
                 </div>
@@ -233,7 +259,7 @@
             <p>Let’s discuss your next painting project and bring your vision to life.</p>
             <a href="contact.html" class="footer-cta-link">Get in touch</a>
         </div>
-        <p class="footer-copyright">&copy; 2026 Daniel Parpala. All rights reserved.</p>
+        <p class="footer-copyright">&copy; 2026 All rights reserved.</p>
     </footer>
 
     <!-- Video Modal -->
